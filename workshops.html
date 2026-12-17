@@ -1,0 +1,215 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>الورشات | نادي البرمجة الجامعي</title>
+
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+
+    <a href="#main-content" class="skip-link">
+        تخط إلى المحتوى الرئيسي
+    </a>
+
+    <header id="top">
+
+        <a href="index.html">
+            <img src="logo.avif" alt="شعار نادي البرمجة الجامعي"
+                 width="80" height="80">
+        </a>
+
+        <p><strong>نادي البرمجة الجامعي</strong></p>
+
+        <!-- قائمة التنقل -->
+
+        <nav aria-label="القائمة الرئيسية">
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="about.html">عن النادي</a></li>
+                <li><a href="workshops.html" aria-current="page">الورشات</a></li>
+                <li><a href="news.html">الأخبار</a></li>
+                <li><a href="register.html">التسجيل</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main id="main-content">
+
+        <h1>ورشات هذا الفصل</h1>
+
+        <p>
+            كل الورشات مجانية ومفتوحة لأعضاء النادي،
+            ويكفي أن تحضر قبل البدء بخمس دقائق.
+        </p>
+
+        <section>
+
+            <h2>الجدول الأسبوعي</h2>
+
+            <!-- جدول الورشات -->
+
+            <div class="table-container">
+
+                <table class="workshops-table">
+
+                    <caption>جدول الورشات الأسبوعي</caption>
+
+                    <thead>
+
+                        <tr>
+                            <th scope="col">اليوم</th>
+                            <th scope="col">الورشة</th>
+                            <th scope="col">المدرب</th>
+                            <th scope="col">الوقت</th>
+                            <th scope="col">الساعات</th>
+                            <th scope="col">المستوى</th>
+                            <th scope="col">القاعة</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                        <!-- rowspan: دمج الخلايا عمودياً -->
+
+                        <tr>
+                            <th rowspan="2">الأحد</th>
+                            <td>أساسيات HTML</td>
+                            <td>م. أحمد سالم</td>
+                            <td>10:00 - 12:00</td>
+                            <td>2</td>
+                            <td>مبتدئ</td>
+                            <td>مختبر 3</td>
+                        </tr>
+
+                        <tr>
+                            <td>Git و GitHub</td>
+                            <td>م. ليلى حسن</td>
+                            <td>12:30 - 1:30</td>
+                            <td>1</td>
+                            <td>مبتدئ</td>
+                            <td>مختبر 3</td>
+                        </tr>
+
+                        <tr>
+                            <th rowspan="2">الثلاثاء</th>
+                            <td>تنسيق الصفحات بـ CSS</td>
+                            <td>م. أحمد سالم</td>
+                            <td>11:00 - 1:00</td>
+                            <td>2</td>
+                            <td>مبتدئ</td>
+                            <td>قاعة 105</td>
+                        </tr>
+
+                        <tr>
+                            <td>أساسيات JavaScript</td>
+                            <td>م. سامر خليل</td>
+                            <td>1:30 - 3:30</td>
+                            <td>2</td>
+                            <td>متوسط</td>
+                            <td>قاعة 105</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">الأربعاء</th>
+                            <td>تصميم واجهات الجوال</td>
+                            <td>م. ليلى حسن</td>
+                            <td>10:00 - 12:00</td>
+                            <td>2</td>
+                            <td>متوسط</td>
+                            <td>مختبر 2</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">الخميس</th>
+                            <td>مسابقة حل المسائل</td>
+                            <td>أعضاء النادي</td>
+                            <td>12:00 - 2:00</td>
+                            <td>2</td>
+                            <td>كل المستويات</td>
+                            <td>قاعة 105</td>
+                        </tr>
+
+                    </tbody>
+
+                    <!-- colspan: دمج الخلايا أفقياً -->
+
+                    <tfoot>
+
+                        <tr>
+                            <th colspan="4">
+                                مجموع ساعات الورشات أسبوعياً
+                            </th>
+
+                            <td>11</td>
+
+                            <td colspan="2">
+                                جميع الورشات مجانية
+                            </td>
+                        </tr>
+
+                    </tfoot>
+
+                </table>
+
+            </div>
+
+        </section>
+
+        <section>
+
+            <h2>ماذا تحضر معك؟</h2>
+
+            <ol>
+                <li>حاسوبك المحمول (إن أمكن).</li>
+                <li>محرر نصوص مثبت مثل VS Code.</li>
+                <li>فضولك وأسئلتك.</li>
+            </ol>
+
+            <p class="note">
+                <strong>لست عضواً بعد؟</strong>
+                <a href="register.html">سجل في النادي</a>
+                لحجز مكانك في الورشات.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <address>
+            مبنى المختبرات، الطابق الثاني<br>
+
+            البريد:
+            <a href="mailto:club@example.com">club@example.com</a>
+
+            &middot;
+
+            الهاتف:
+            <a href="tel:+970590000000">0590000000</a>
+        </address>
+
+        <p>
+            <small>
+                &copy; 2026 نادي البرمجة الجامعي.
+                جميع الحقوق محفوظة.
+            </small>
+        </p>
+
+        <p>
+            <a href="#top">العودة إلى الأعلى &uarr;</a>
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

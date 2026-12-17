@@ -5,9 +5,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>الرئيسية | نادي البرمجة الجامعي</title>
+    <link rel="stylesheet" href="CSS/style.css">
 </head>
 <body>
-
+    <a href="#main-content" class="skip-link">تخط الى المحتوى الرئيسي</a>
+    <header id="top">
     <!-- الشعار صورة تعمل كرابط إلى الصفحة الرئيسية -->
 
     <a href="index.html">
@@ -17,62 +19,124 @@
 
     <!-- روابط التنقل بين صفحات الموقع (مسارات نسبية) -->
 
-    <p>
-        <a href="index.html">الرئيسية</a> |
-        <a href="about.html">عن النادي</a> |
-        <a href="workshops.html">الورشات</a>
-    </p>
+    <p><strong>نادي البرمجة الجامعي</strong></p>
 
-    <hr>
-    <h1 id="top">نادي البرمجة الجامعي</h1>
+        <!-- قائمة التنقل -->
+        <nav aria-label="القائمة الرئيسية">
+            <ul>
+                <li><a href="index.html" aria-current="page">الرئيسية</a></li>
+                <li><a href="about.html">عن النادي</a></li>
+                <li><a href="workshops.html">الورشات</a></li>
+                <li><a href="news.html">الأخبار</a></li>
+                <li><a href="register.html">التسجيل</a></li>
+            </ul>
+        </nav>
 
-    <p>مجتمع طلابي <strong>مفتوح لجميع التخصصات</strong>
-    لتعلم البرمجة <em>بالممارسة</em> والعمل الجماعي.
-     </p>
+    </header>
+    <main id="main-content">
 
-     <p>نلتقي كل أسبوع في <mark>مبنى المختبرات</mark>،
-    ونحول الأفكار إلى مشاريع حقيقية.
-     </p>
+        <section class="hero">
 
-    <img src="workshop.png"
-     alt="طلاب يتابعون ورشة عمل أمام شاشة عرض"
-     width="480" height="270">
+            <h1 >نادي البرمجة الجامعي</h1>
 
-<h2>لماذا تنضم إلينا؟</h2>
+            <p>
+                مجتمع طلابي <strong>مفتوح لجميع التخصصات</strong>
+                لتعلم البرمجة <em>بالممارسة</em> والعمل الجماعي.
+            </p>
 
-<ul>
-    <li>تتعلم مهارات عملية لا تكفيها المحاضرات وحدها.</li>
-    <li>تعمل ضمن فريق على مشاريع تخدم الجامعة.</li>
-    <li>تتعرف على طلاب يشاركونك الاهتمام نفسه.</li>
-    <li>تبني ملف أعمال تعرضه على GitHub.</li>
-</ul>
+            <p>
+                نلتقي كل أسبوع في <mark>مبنى المختبرات</mark>،
+                ونحول الأفكار إلى مشاريع حقيقية.
+            </p>
+            <p><a href="register.html" class="btn">انضم الى النادي الآن</a></p>
+    <figure>
+              
+                <img src="workshop.png"
+                     alt="طلاب يتابعون ورشة عمل أمام شاشة عرض"
+                     width="480" height="270">
 
-<h2>النادي بالأرقام</h2>
+                <figcaption>
+                    ورشة أسبوعية في مختبر 3.
+                </figcaption>
 
-<ul>
-    <li><strong>120</strong> عضواً من 8 تخصصات</li>
-    <li><strong>6</strong> ورشات كل أسبوع</li>
-    <li><strong>15</strong> مشروعاً منجزاً منذ التأسيس</li>
-</ul>
+    </figure>
+    </section>
+    <section>
 
-<h2>أقرب ورشة</h2>
+            <h2>لماذا تنضم إلينا؟</h2>
 
-<h3>أساسيات HTML</h3>
+            <ul class="checklist">
+                <li>تتعلم مهارات عملية لا تكفيها المحاضرات وحدها.</li>
+                <li>تعمل ضمن فريق على مشاريع تخدم الجامعة.</li>
+                <li>تتعرف على طلاب يشاركونك الاهتمام نفسه.</li>
+                <li>تبني ملف أعمال تعرضه على GitHub.</li>
+            </ul>
 
-<p>
-    يوم الأحد من 10:00 إلى 12:00<br>
-    مختبر 3 - مع م. أحمد سالم
-</p>
+    </section>
+    <section>
 
-<p><a href="workshops.html">اطّلع على جدول الورشات كاملاً</a></p>
+            <h2>النادي بالأرقام</h2>
 
-<hr>
+            <ul class="stats">
+                <li><strong>120</strong> عضواً من 8 تخصصات</li>
+                <li><strong>6</strong> ورشات كل أسبوع</li>
+                <li><strong>15</strong> مشروعاً منجزاً منذ التأسيس</li>
+            </ul>
 
-<p><small>نادي البرمجة الجامعي - جميع الحقوق محفوظة 2026</small></p>
+        </section>
+        <section>
 
-<!-- رابط داخلي يعود إلى العنصر الذي يحمل id="top" -->
+            <h2>أقرب ورشة</h2>
+            <article class="card">
 
-<p><a href="#top">العودة إلى الأعلى</a></p>
+            <h3>أساسيات HTML</h3>
+
+            <p>
+                يوم الأحد من 10:00 إلى 12:00<br>
+                مختبر 3 - مع م. أحمد سالم
+            </p>
+
+            <p>
+                <a href="workshops.html">
+                    اطّلع على جدول الورشات كاملاً
+                </a>
+            </p>
+            </article>
+        </section>
+        <section>
+    <h2>آخر الأخبار</h2>
+
+    <!-- article: محتوى مستقل يمكن فهمه وحده -->
+
+    <article class="card">
+        <h3>
+            <a href="news.html">اختتام هاكاثون النادي 2026</a>
+        </h3>
+
+        <p><time datetime="2026-10-15">15 أكتوبر 2026</time></p>
+
+        <p>12 فريقاً و60 طالباً في 24 ساعة من البرمجة المتواصلة&hellip;</p>
+    </article>
+</section>
+
+
+    </main>
+    <footer>
+ <!-- address: معلومات التواصل مع صاحب الموقع -->
+
+    <address>
+        مبنى المختبرات، الطابق الثاني<br>
+        البريد: <a href="mailto:club@example.com">club@example.com</a>
+        &middot; الهاتف: <a href="tel:+970590000000">0590000000</a>
+    </address>
+
+    <!-- &copy; و &uarr; رموز HTML (Entities) -->
+
+    <p><small>&copy; 2026 نادي البرمجة الجامعي. جميع الحقوق محفوظة.</small></p>
+
+    <p><a href="#top">العودة إلى الأعلى &uarr;</a></p>
+
+</footer>
 
 </body>
 </html>

@@ -4,50 +4,115 @@
 
 <head>
     <meta charset="UTF-8">
-    <title>شكراً للتسجيل - نادي البرمجة الجامعي</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>شكراً لك | نادي البرمجة الجامعي</title>
+
+    <link rel="stylesheet" href="CSS/style.css">
 </head>
 
 <body>
-    <header>
-        <img src="logo.avif" alt="شعار نادي البرمجة" width="100">
 
-        <nav>
-            <p>
-                <a href="index.html">الرئيسية</a> |
-                <a href="about.html">عن النادي</a> |
-                <a href="workshops.html">الورشات</a> |
-                <a href="register.html">التسجيل</a>
-            </p>
+    <a href="#main-content" class="skip-link">
+        تخط إلى المحتوى الرئيسي
+    </a>
+
+    <header id="top">
+
+        <a href="index.html">
+            <img src="logo.avif" alt="شعار نادي البرمجة الجامعي"
+                 width="80" height="80">
+        </a>
+
+        <p><strong>نادي البرمجة الجامعي</strong></p>
+
+        <!-- قائمة التنقل -->
+
+        <nav aria-label="القائمة الرئيسية">
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="about.html">عن النادي</a></li>
+                <li><a href="workshops.html">الورشات</a></li>
+                <li><a href="news.html">الأخبار</a></li>
+                <li><a href="register.html">التسجيل</a></li>
+            </ul>
         </nav>
+
     </header>
 
-    <hr>
+    <main id="main-content">
 
-    <main>
+        <section class="thanks-card">
 
-        <h1>شكراً لك، تم استلام طلبك!</h1>
+            <p class="success-icon">&#10003;</p>
 
-        <p>
-            سنراجع طلبك ونتواصل معك عبر البريد الإلكتروني خلال أسبوع.
-        </p>
+            <h1>شكراً لك، تم إرسال طلبك التجريبي!</h1>
 
-        <p>
-            انظر إلى شريط العنوان في المتصفح: ستجد البيانات التي
-            أرسلتها بعد علامة ? لأن النموذج يستخدم
-            <strong>GET</strong>.
-        </p>
+            <p>
+                شكراً لاهتمامك بالانضمام إلى نادي البرمجة الجامعي.
+            </p>
 
-        <p>
-            <a href="workshops.html">تصفح جدول الورشات</a> |
-            <a href="register.html">العودة إلى الاستمارة</a>
-        </p>
+            <!-- ملاحظة تعليمية حول طريقة GET -->
+
+            <aside class="card">
+
+                <h3>ملاحظة تعليمية</h3>
+
+                <p>
+                    انظر إلى شريط العنوان في المتصفح:
+                    ستجد البيانات التي أرسلتها بعد علامة
+                    <strong>?</strong>
+                    لأن النموذج يستخدم طريقة
+                    <strong>GET</strong>.
+                </p>
+
+            </aside>
+
+            <p>
+                <a href="workshops.html" class="btn">
+                    تصفح جدول الورشات
+                </a>
+            </p>
+
+            <p>
+                <a href="register.html">العودة إلى الاستمارة</a>
+
+                &middot;
+
+                <a href="index.html">الصفحة الرئيسية</a>
+            </p>
+
+        </section>
 
     </main>
 
-    <hr>
-
     <footer>
-        <p>نادي البرمجة الجامعي - جميع الحقوق محفوظة 2026</p>
+
+        <address>
+
+            مبنى المختبرات، الطابق الثاني<br>
+
+            البريد:
+            <a href="mailto:club@example.com">club@example.com</a>
+
+            &middot;
+
+            الهاتف:
+            <a href="tel:+970590000000">0590000000</a>
+
+        </address>
+
+        <p>
+            <small>
+                &copy; 2026 نادي البرمجة الجامعي.
+                جميع الحقوق محفوظة.
+            </small>
+        </p>
+
+        <p>
+            <a href="#top">العودة إلى الأعلى &uarr;</a>
+        </p>
+
     </footer>
 
 </body>

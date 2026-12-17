@@ -1,182 +1,331 @@
 
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>التسجيل | نادي البرمجة الجامعي</title>
+    <link rel="stylesheet" href="CSS/style.css">
 </head>
+
 <body>
-    <a href="index.html">
-        <img src="logo.avif" alt="شعار نادي البرمجة الجامعي" width="80" height="80">
 
+    <a href="#main-content" class="skip-link">
+        تخط إلى المحتوى الرئيسي
     </a>
-    <p>
-        
-        <a href="index.html">الرئيسية</a>     |
-        <a href="about.html">عن النادي</a>   |
-        <a href="workshops.html">الورشات</a>  |
-        <a href="register.html">التسجيل</a>    
-    </p>
-    <hr>
-      <h1 id ="top">اسمارة الانتساب الى النادي</h1>
-    <p>املأ الأستمارة وسنتوال معك خلال اسبوع . الحقول المعلمة ب<strong>*</strong>اجبارية .  </p>
-      <hr>
-      <!--
-      action : الصفحة التي تستقبل البيانات
-      method: طريقة الارسال 
-      Get :  يعرض البيانات في شريط العنوان فترى ما ارسل (مناسب للتجربة الان)
-     register.php الى post لاحقا (الاسبوع ١١ )نرسلها ب
-      -->
-    
-<form action="thanks.html" method="GET">
-    <fieldset>
-       <legend>البيانات الشخصية </legend>
-        <p>
-           <label for="fulllName" >الاسم الكامل</label><br>
-           <input type="text" id="fulllName" name="fulllName"
-                  placeholder="مثال : سارة أحمد"
-                  required minlength="3" maxlength="50" autofocus>
-        </p>
-        <p>
-            <label for="studentId">الرقم الجامعي *</label><br>
-            <input type="text" id="studentId" name="studentId"
-            placeholder="9 أرقام "
-            required pattern="[0-9]{9}"
-            title="الرقم الجامعي من ٩ أرقام">
 
-        </p>
-        <p>
-            <label for="email">البريد الالكتروني *</label><br>
-            <input type="email" id="email" name="email" dir="ltr"
-            placeholder="name@example.com" required >
+    <header id="top">
 
-        </p>
-        <p>
-           <label for="phone">رقم الجوال *</label><br>
-            <input type="tel" id="phone" name="phone" dir="ltr"
-            placeholder="059-123-457"
-            pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" 
-            title="الصيغة : 059-123-4567" >
-        </p>
-         <p>
-           <label for="birthDate"> تاريخ الميلاد </label><br>
-            <input type="date" id="birthDate" name="birthDate" 
-                   min="1990-01-01" max="2010-12-31">
-           
-        </p>
-    </fieldset>
+        <a href="index.html">
+            <img src="logo.avif" alt="شعار نادي البرمجة الجامعي"
+                 width="80" height="80">
+        </a>
 
-        <legend>لابيانات الأكاديمية</legend>
+        <p><strong>نادي البرمجة الجامعي</strong></p>
+
+        <!-- قائمة التنقل -->
+
+        <nav aria-label="القائمة الرئيسية">
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="about.html">عن النادي</a></li>
+                <li><a href="workshops.html">الورشات</a></li>
+                <li><a href="news.html">الأخبار</a></li>
+                <li><a href="register.html" aria-current="page">التسجيل</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main id="main-content">
+
+        <h1>استمارة الانتساب إلى النادي</h1>
+
         <p>
-        <label for="major" >التخصص * </label><br>
-           <select id="major" name="major" required>
-               <option value="">--اختر تخصصك--</option>
-               <optgroup label="كلية العلوم التطبيقية">
-                   <option value="cs">علم الحاسوب</option>
-                   <option value="it">تكنولوجيات المعلومات </option>
-                   <option value="mm">الوسائط المتعددة </option>
-                </optgroup>
-                <optgroup label="كليات أخرى">
-                    <option value="eng"> الهندسة</option>
-                    <option value="bus"> ادارة الاعمال </option>
-                    <option value="other">تخصص اخر  </option>
-                </optgroup>
-           </select>
+            املأ الاستمارة وسنتواصل معك خلال أسبوع.
+            الحقول المعلمة بـ <strong>*</strong> إجبارية.
         </p>
-        <fieldset>            
-            <legend>السنة الدراسية*</legend>    
-            <input type="radio" id="year1" name="year" value="1" required>
-            <label for="year1">الأولى</label>
-            <input type="radio" id="year2" name="year" value="2">
-            <label for="year1">الثانية</label>
-            <input type="radio" id="year3" name="year" value="3">
-            <label for="year1">الثالثة</label>
-            <input type="radio" id="year4" name="year" value="4">
-            <label for="year1">الرابعة</label>
-        </fieldset>    
-        <p>
-            <label for="semester">الفصل الدراسي</label><br>
-            <!--readonly : يرسل النموذج ولايمكن تعديله-->
-            <input type="text" id="semester " name="semester" value="الأول 2026-2027" readonly>
-        </p>
-        </fieldset>    
-        <fieldset>
-             <legend>الورشات و الاهتمامات</legend>
-             <!--checkbox:. هنا نضع العنصر داخل labelيمكن اختيار اكثر من خيار-->
-             <fieldset>
-             <legend>الورشات التي تريد حضورها</legend>
-             <label><input type="checkbox" name="workshops" value="html" checked>أساسيات Html  </label><br>
-             <label><input type="checkbox" name="workshops" value="git" >Git و GitHub  </label><br>
-             <label><input type="checkbox" name="workshops" value="css" >تنسيف الصفحات ب CSS</label><br>
-             <label><input type="checkbox" name="workshops" value="js" > أساسيات JavaScript </label><br>
-             <label><input type="checkbox" name="workshops" value="mobile">تصميم واجهات الجوال </label><br>
-            <label><input type="checkbox" name="workshops" value="problems"> مسابقة حل المسائل</label><br>
+
+        <!--
+        action: الصفحة التي تستقبل البيانات
+        method: طريقة الإرسال
+        GET: يعرض البيانات في شريط العنوان للتجربة
+        POST: يستخدم لاحقاً عند التعامل مع الخادم
+        -->
+
+        <form action="thanks.html" method="GET" class="register-form">
+
+            <fieldset>
+
+                <legend>البيانات الشخصية</legend>
+
+                <p>
+                    <label for="fullName">الاسم الكامل *</label><br>
+
+                    <input type="text" id="fullName" name="fullName"
+                           placeholder="مثال: سارة أحمد"
+                           required minlength="3" maxlength="50" autofocus>
+                </p>
+
+                <p>
+                    <label for="studentId">الرقم الجامعي *</label><br>
+
+                    <input type="text" id="studentId" name="studentId"
+                           placeholder="9 أرقام"
+                           required pattern="[0-9]{9}"
+                           title="الرقم الجامعي من 9 أرقام">
+                </p>
+
+                <p>
+                    <label for="email">البريد الإلكتروني *</label><br>
+
+                    <input type="email" id="email" name="email" dir="ltr"
+                           placeholder="name@example.com" required>
+                </p>
+
+                <p>
+                    <label for="phone">رقم الجوال *</label><br>
+
+                    <input type="tel" id="phone" name="phone" dir="ltr"
+                           placeholder="059-123-4567"
+                           pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"
+                           title="الصيغة: 059-123-4567" required>
+                </p>
+
+                <p>
+                    <label for="birthDate">تاريخ الميلاد</label><br>
+
+                    <input type="date" id="birthDate" name="birthDate"
+                           min="1990-01-01" max="2010-12-31">
+                </p>
 
             </fieldset>
 
-            <p>
-                <label for="language">لغة البرمجة المفضلة</label><br>
-                <!--datalist:اقتراحات اثناء الكتابة مع امكانية كتابة قيمة اخرى-->
-                <input type="text" id="language" name="language" list="language" placeholder="ابدأ بالكتابة...">
-                <datalist id="languages">
-                    <option value="JavaScript">
-                    <option value="python">
-                    <option value="java">
-                    <option value="c++"> 
-                    <option value="PHP">
-                    <option value="Dart">
-                </datalist>
+            <fieldset>
+
+                <legend>البيانات الأكاديمية</legend>
+
+                <p>
+                    <label for="major">التخصص *</label><br>
+
+                    <select id="major" name="major" required>
+
+                        <option value="">-- اختر تخصصك --</option>
+
+                        <optgroup label="كلية العلوم التطبيقية">
+                            <option value="cs">علم الحاسوب</option>
+                            <option value="it">تكنولوجيا المعلومات</option>
+                            <option value="mm">الوسائط المتعددة</option>
+                        </optgroup>
+
+                        <optgroup label="كليات أخرى">
+                            <option value="eng">الهندسة</option>
+                            <option value="bus">إدارة الأعمال</option>
+                            <option value="other">تخصص آخر</option>
+                        </optgroup>
+
+                    </select>
+                </p>
+
+                <fieldset>
+
+                    <legend>السنة الدراسية *</legend>
+
+                    <input type="radio" id="year1" name="year"
+                           value="1" required>
+                    <label for="year1">الأولى</label>
+
+                    <input type="radio" id="year2" name="year" value="2">
+                    <label for="year2">الثانية</label>
+
+                    <input type="radio" id="year3" name="year" value="3">
+                    <label for="year3">الثالثة</label>
+
+                    <input type="radio" id="year4" name="year" value="4">
+                    <label for="year4">الرابعة</label>
+
+                </fieldset>
+
+                <p>
+                    <label for="semester">الفصل الدراسي</label><br>
+
+                    <!-- readonly: يرسل مع النموذج ولا يمكن تعديله -->
+
+                    <input type="text" id="semester" name="semester"
+                           value="الأول 2026-2027" readonly>
+                </p>
+
+            </fieldset>
+
+            <fieldset>
+
+                <legend>الورشات والاهتمامات</legend>
+
+                <!-- checkbox: يمكن اختيار أكثر من خيار -->
+
+                <fieldset>
+
+                    <legend>الورشات التي تريد حضورها</legend>
+
+                    <label>
+                        <input type="checkbox" name="workshops"
+                               value="html" checked>
+                        أساسيات HTML
+                    </label><br>
+
+                    <label>
+                        <input type="checkbox" name="workshops" value="git">
+                        Git و GitHub
+                    </label><br>
+
+                    <label>
+                        <input type="checkbox" name="workshops" value="css">
+                        تنسيق الصفحات بـ CSS
+                    </label><br>
+
+                    <label>
+                        <input type="checkbox" name="workshops" value="js">
+                        أساسيات JavaScript
+                    </label><br>
+
+                    <label>
+                        <input type="checkbox" name="workshops" value="mobile">
+                        تصميم واجهات الجوال
+                    </label><br>
+
+                    <label>
+                        <input type="checkbox" name="workshops" value="problems">
+                        مسابقة حل المسائل
+                    </label>
+
+                </fieldset>
+
+                <p>
+                    <label for="language">لغة البرمجة المفضلة</label><br>
+
+                    <!-- datalist: اقتراحات أثناء الكتابة -->
+
+                    <input type="text" id="language" name="language"
+                           list="languages" placeholder="ابدأ بالكتابة...">
+
+                    <datalist id="languages">
+                        <option value="JavaScript">
+                        <option value="Python">
+                        <option value="Java">
+                        <option value="C++">
+                        <option value="PHP">
+                        <option value="Dart">
+                    </datalist>
+                </p>
+
+                <p>
+                    <label for="github">رابط حسابك على GitHub</label><br>
+
+                    <input type="url" id="github" name="github" dir="ltr"
+                           placeholder="https://github.com/username">
+                </p>
+
+                <p>
+                    <label for="hours">
+                        الساعات التي يمكن تخصيصها أسبوعياً (1-10)
+                    </label><br>
+
+                    <input type="range" id="hours" name="hours"
+                           min="1" max="10" step="1" value="4">
+                </p>
+
+                <p>
+                    <label for="teamSize">
+                        عدد أعضاء الفريق الذي تفضل العمل معه
+                    </label><br>
+
+                    <input type="number" id="teamSize" name="teamSize"
+                           min="2" max="6" value="3">
+                </p>
+
+                <p>
+                    <label for="shirtcolor">لون قميص النادي المفضل لديك</label><br>
+
+                    <input type="color" id="shirtcolor" name="shirtcolor"
+                           value="#4f46e5">
+                </p>
+
+            </fieldset>
+
+            <fieldset>
+
+                <legend>معلومات إضافية</legend>
+
+                <p>
+                    <label for="motivation">
+                        لماذا تريد الانضمام إلى النادي؟ *
+                    </label><br>
+
+                    <textarea id="motivation" name="motivation"
+                              rows="5" cols="50"
+                              placeholder="اكتب 20 حرفاً على الأقل"
+                              required minlength="20" maxlength="500"></textarea>
+                </p>
+
+                <p>
+                    <label for="photo">صورة شخصية (اختياري)</label><br>
+
+                    <!--
+                    رفع الملفات فعلياً يحتاج method="POST"
+                    و enctype="multipart/form-data"
+                    -->
+
+                    <input type="file" id="photo" name="photo"
+                           accept="image/*">
+                </p>
+
+                <p>
+                    <input type="checkbox" id="agree" name="agree"
+                           value="yes" required>
+
+                    <label for="agree">
+                        أتعهد بحضور اللقاءات والالتزام بقواعد النادي
+                    </label>
+                </p>
+
+                <!-- hidden: قيمة ترسل مع النموذج ولا تظهر للمستخدم -->
+
+                <input type="hidden" name="source" value="club-website">
+
+            </fieldset>
+
+            <p class="form-actions">
+
+                <button type="submit" class="btn">إرسال الطلب</button>
+
+                <button type="reset" class="btn-reset">مسح الحقول</button>
 
             </p>
-            <p>
-                <label for="github">رابط حسابك على GitHub</label><br>
-                <input type="url" id="github" name="github" dir="ltr"
-                  placeholder="https://github.com/username">
-            </p>
-            <p>
-                <label for="hours">الساعات التي يمكن تخصيصها اسبوعيا(10-1)</label><br>
-                <input type="range" id="hours" name="hours " min="1" max="10" step="1" value="4">
-            </p>
-            <p>
-                <label for="teamSize">عدد اعضاء الفريق الذي تفضل العمل معه</label><br>
-                <input type="number" id="teamSize" name="teamSize" min="2" max="6" value="3">
 
-            </p>
-            <p>
-                <label for="shirtcolor">لون قمي النادي المفضل لديك</label><br>
-                <input type="color" id="shirtcolor" name="shirtcolor" value="#4f46e5">
+        </form>
 
-            </p>
-        </fieldset>
-        <fieldset>
-            <legend>معلومات اضافية</legend>
-            <p>
-                <label for="motivation">لماذا تريد الانضمام الى النادي؟*</label><br>
-                <textarea id="motivation" name="motivation" rows="5" cols="50" placeholder="اكتب 20 حرفا على الأقل" 
-                         required minlength="20" maxlength="500"></textarea>
-            </p>
-            <p>
+    </main>
 
-                <label for="photo">صورة شخصية(اختياري)</label><br>
-                <!--رفع الملفات فعليا يحتاج method="POST"و enctype="multipart/from-data"-->
-                <input type="file" id="photo" name="photo" accept="image/*">
-            </p>
-            <p>
-                <input type="checkbox" id="agree" value="yes" required>
-                <label for="agree">تعهد بحضور اللقاءات والاتزام بقواعد النادي</label>
-            </p>
-            <!--hidden: قيمة ترسل مع النموذج ولا تظهر للمستخدم-->
-            <input type="hidden" name="source" value="club-website">
-        </fieldset>
+    <footer>
+
+        <address>
+            مبنى المختبرات، الطابق الثاني<br>
+            البريد: <a href="mailto:club@example.com">club@example.com</a>
+            &middot;
+            الهاتف: <a href="tel:+970590000000">0590000000</a>
+        </address>
+
         <p>
-
-            <button type="submit">ارسال الطلب</button>
-            <button type="reset">مسح الحقول</button>
+            <small>
+                &copy; 2026 نادي البرمجة الجامعي. جميع الحقوق محفوظة.
+            </small>
         </p>
 
-</form>
-<hr>
-<p><small>نادي البرمجة الجامعي - جميع الحقوق محفوظة 2026</small></p>
-<p><a href="#top">العودة الى الاعلى</a></p>
+        <p><a href="#top">العودة إلى الأعلى &uarr;</a></p>
+
+    </footer>
+
 </body>
+
+</html>
